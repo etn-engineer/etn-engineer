@@ -28,13 +28,24 @@ We're five Computer Techniques Engineering students at Al-Kafeel University in I
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Skills & Tools
+
+| Skill | What we work on |
+| --- | --- |
+| Web & Mobile | Interface development, cross-platform apps, and backend integration |
+| Applied AI | Prototyping with AI models and integrating them into applications |
+| Embedded Systems | Microcontroller firmware, sensor integration, and hardware prototyping |
+
+**Featured stack**
 
 <p>
-  <img src="https://img.shields.io/badge/Software-14173D?style=for-the-badge&amp;logoColor=white" alt="Software" />
-  <img src="https://img.shields.io/badge/AI-2A3BA8?style=for-the-badge" alt="AI" />
-  <img src="https://img.shields.io/badge/Embedded-14173D?style=for-the-badge" alt="Embedded systems" />
-  <img src="https://img.shields.io/badge/Web_%26_Mobile-E8B04A?style=for-the-badge&amp;labelColor=E8B04A&amp;logoColor=14173D" alt="Web and mobile" />
+  <img src="https://img.shields.io/badge/Flutter-2A3BA8?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Firebase-14173D?style=for-the-badge&amp;logo=firebase&amp;logoColor=E8B04A" alt="Firebase" />
+  <img src="https://img.shields.io/badge/ESP32-14173D?style=for-the-badge&amp;logo=espressif&amp;logoColor=white" alt="ESP32" />
+</p>
+
+<p align="center">
+  <img src="assets/etn-circuit.gif" alt="Animated circuit traces around the ETN peak and gold dot" width="100%" />
 </p>
 
 ---
