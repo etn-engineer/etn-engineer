@@ -12,7 +12,11 @@
 
 ### 👋 About ETN
 
+<img src="assets/etn-avatar.png" align="right" width="104" alt="Official ETN team logo" />
+
 We're five Computer Techniques Engineering students at Al-Kafeel University in Iraq. We build web and mobile apps, AI prototypes, and embedded systems that connect software to hardware.
+
+<p dir="rtl">إحنا خمسة طلاب هندسة تقنيات الحاسوب بجامعة الكفيل. نبني تطبيقات ويب وموبايل، ونشتغل على الذكاء الاصطناعي والأنظمة المدمجة.</p>
 
 ---
 
@@ -24,7 +28,19 @@ We're five Computer Techniques Engineering students at Al-Kafeel University in I
 | AI | Model-powered prototypes and applications |
 | Embedded Systems | Software that interacts with sensors and hardware |
 
+**Project concept · NFC attendance.** Tap an NFC card to record attendance with an ESP32 reader, a Flutter app, and a Firebase backend.
+
 [Browse our GitHub repositories](https://github.com/etn-engineer?tab=repositories)
+
+---
+
+### 🔬 How We Build
+
+<p align="center">
+  <img src="assets/etn-build-loop.gif" width="100%" alt="Define the use case, build a prototype, then test and demo it" />
+</p>
+
+We start with a use case we can demonstrate, build the core interaction, and test it before the demo. We take our work to hackathons, competitions, and exhibitions.
 
 ---
 
@@ -63,4 +79,8 @@ We're five Computer Techniques Engineering students at Al-Kafeel University in I
 
 ### 📫 Let's Connect
 
-Follow [@etn-engineer](https://github.com/etn-engineer) for project updates.
+Have an idea for ETN or a project we could build together? [Start a conversation on GitHub](https://github.com/etn-engineer/etn-engineer/issues/new) or [follow the team](https://github.com/etn-engineer) for updates.
+
+<p align="center">
+  <img src="assets/etn-ascent.gif" width="100%" alt="Animated ETN ascent marks and Rise above slogan" />
+</p>
